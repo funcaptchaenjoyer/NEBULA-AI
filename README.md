@@ -1,22 +1,33 @@
+<div align="center">
+
 # NEBULA AI
 
-**A pocket-sized AI assistant for the ESP32-2432S028 touchscreen.**
+**A pocket-sized AI assistant for ESP32.**
 
-<!-- Preview will appear after the firmware and media archive is uploaded. -->
+![C++](https://img.shields.io/badge/C%2B%2B-Embedded-00599C) ![ESP32](https://img.shields.io/badge/Hardware-ESP32-E7352C) ![FreeRTOS](https://img.shields.io/badge/RTOS-FreeRTOS-2E8B57) ![Version](https://img.shields.io/badge/Version-3.2-8B5CF6)
 
-![C++](https://img.shields.io/badge/C%2B%2B-embedded-00599C) ![ESP32](https://img.shields.io/badge/Hardware-ESP32-E7352C) ![FreeRTOS](https://img.shields.io/badge/RTOS-FreeRTOS-2E8B57) ![Version](https://img.shields.io/badge/Version-3.2-8B5CF6) ![Status](https://img.shields.io/badge/Status-experimental-orange)
+[![NEBULA AI interface showcase — click to watch](nebula_github/media/preview.jpg)](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/nebula_github/media/demo.mp4)
 
-## Demo
+[**▶ Watch the UI showcase on GitHub**](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/nebula_github/media/demo.mp4) · [Firmware](nebula_github/NEBULA_AI_v3_2) · [Installation](#getting-started)
 
-The demonstration MP4 and JPG cover are prepared in the v3.2 distribution, but are not yet uploaded to this repository.
+</div>
 
-The video and cover show the earlier purple interface (v3.1); they are **simulated interface previews**, recreated from the firmware's layout, color palette and neural-core animation. They are not recordings of physical hardware or live API responses. The response, network names and timing are illustrative.
+## UI showcase
+
+Rendered interface walkthrough of v3.2: animated neural core, chat, Wi-Fi, keyboard and four selectable themes.
+
+| Theme | Appearance |
+| --- | --- |
+| Purple | Signature NEBULA palette (default) |
+| Dark | Minimal dark interface |
+| Light | Bright interface |
+| Green | Cyberpunk-inspired palette |
 
 ## Overview
 
 NEBULA AI brings a conversational AI interface to a 320 × 240 resistive touchscreen using embedded C++, Arduino-ESP32 and Groq's OpenAI-compatible API. A FreeRTOS worker handles HTTPS requests separately from the display loop, allowing the neural-core waiting animation to continue while a response is pending.
 
-## Features implemented in the source
+## Features
 
 - Animated neural core and touchscreen chat interface
 - Four persistent themes (Purple by default, Dark, Light and Green); Settings > Theme
@@ -43,8 +54,6 @@ flowchart LR
 
 ## Getting started
 
-**Publication status:** This repository currently contains the initial documentation and theme palette. The complete v3.2 firmware and media are prepared separately and must still be uploaded.
-
 ### Hardware and tools
 
 - ESP32-2432S028 (CYD), 320 × 240 display; display driver and touch calibration depend on board revision
@@ -54,7 +63,7 @@ flowchart LR
 
 ### Build and upload
 
-1. Clone or download the repository and open `NEBULA_AI_v3_2/NEBULA_AI_v3_2.ino` in Arduino IDE. Keep the accompanying source and header files in the same sketch folder.
+1. Clone or download the repository and open [`NEBULA_AI_v3_2.ino`](nebula_github/NEBULA_AI_v3_2/NEBULA_AI_v3_2.ino) in Arduino IDE. Keep the accompanying source and header files in the same sketch folder.
 2. Install the dependencies and configure TFT_eSPI's `User_Setup.h` for your exact CYD revision. Enable `LOAD_GLCD`, `LOAD_FONT2` and `LOAD_FONT4`.
 3. Select **ESP32 Dev Module** and the board's serial port. For a typical 4 MB CYD, use Huge APP (3 MB No OTA) if necessary.
 4. Create a key at [Groq Console](https://console.groq.com/keys) and edit this line locally in `Nebula.cpp`:
@@ -63,24 +72,25 @@ flowchart LR
    static const char* const API_KEY = "";
    ```
 
-5. Verify, upload, and select a Wi-Fi network on the touchscreen.
+5. Verify, upload, and select a Wi-Fi network on the touchscreen. If colors appear inverted on your display, toggle `TFT_INVERT_COLORS` in `Nebula.cpp` (the packaged default is `false`).
 
 **Security:** Never commit your real API key, compiled firmware containing it, or a flash dump. A blank key is intentionally included in the public source. Local chat and Wi-Fi credentials are stored in NVS; do not assume that storage is encrypted. Chat context is sent to Groq for processing.
 
-## Planned project layout (complete distribution)
+## Project layout
 
 ```text
-NEBULA_AI_v3_2/
-  NEBULA_AI_v3_2.ino   Arduino sketch entry
-  Nebula.cpp           UI, network and application logic
-  NebulaGlyphs.h       Display glyphs
-  NebulaTrust.h        Public CA certificates
-  NebulaTheme.h        RGB565 palettes and color blending
-  FONT_LICENSE.txt     Font attribution and license
-  README.txt           Original installation notes
-media/
-  preview.jpg          Simulated interface cover
-  demo.mp4             Simulated interface video
+nebula_github/
+  NEBULA_AI_v3_2/
+    NEBULA_AI_v3_2.ino   Arduino sketch entry
+    Nebula.cpp           UI, network and application logic
+    NebulaGlyphs.h       Display glyphs
+    NebulaTrust.h        Public CA certificates
+    NebulaTheme.h        RGB565 palettes and color blending
+    FONT_LICENSE.txt     Font attribution and license
+    README.txt           Original installation notes
+  media/
+    preview.jpg          Interface showcase cover
+    demo.mp4             Interface showcase video
 ```
 
 ## Development status
@@ -91,4 +101,4 @@ Experimental prototype. The firmware has not been verified by a full ESP32 compi
 
 Mykola Shatokhin — embedded C++ project, with AI-assisted development and documentation.
 
-The bundled font attribution is in `NEBULA_AI_v3_2/FONT_LICENSE.txt`. No general open-source license is assigned to the firmware in this package; the author can choose one before public release.
+The bundled font attribution is in [FONT_LICENSE.txt](nebula_github/NEBULA_AI_v3_2/FONT_LICENSE.txt). No general open-source license is assigned to the firmware in this package; the author can choose one before public release.
