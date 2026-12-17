@@ -1,17 +1,3 @@
-
-
-https://github.com/user-attachments/assets/432eff3f-8d9f-41eb-86ec-de85d58250cc
-
-
-
-https://github.com/user-attachments/assets/9c769ef0-3410-4cdf-9416-bb6f37415f1a
-
-
-
-
-
-https://github.com/user-attachments/assets/b8287e39-6627-479d-a974-a671647884e0
-
 <div align="center">
 
 # NEBULA AI
@@ -20,23 +6,25 @@ https://github.com/user-attachments/assets/b8287e39-6627-479d-a974-a671647884e0
 
 ![C++](https://img.shields.io/badge/C%2B%2B-Embedded-00599C) ![ESP32](https://img.shields.io/badge/Hardware-ESP32-E7352C) ![FreeRTOS](https://img.shields.io/badge/RTOS-FreeRTOS-2E8B57) ![Version](https://img.shields.io/badge/Version-3.2-8B5CF6)
 
-[![NEBULA AI interface showcase — click to watch](nebula_github/media/preview.jpg)](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/demo.mp4)
+![NEBULA AI interface preview](nebula_github/media/preview.jpg)
 
-[**▶ Watch the UI showcase on GitHub**](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/demo.mp4) · [**▶ Hardware demo**](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/hardwaredemo.mp4) · [Firmware](nebula_github/NEBULA_AI_v3_2) · [Installation](#getting-started)
+[Video demonstrations](#video-demonstrations) · [Firmware](nebula_github/NEBULA_AI_v3_2) · [Installation](#getting-started)
 
 </div>
 
-## UI showcase
+## Video demonstrations
 
-| Video | Description |
-| --- | --- |
-| [▶ Hardware demo](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/hardwaredemo.mp4) | Physical ESP32-2432S028 prototype in operation |
-| [▶ Product showcase](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/demo.mp4) | v3.2 interface presentation |
+Physical ESP32 prototype and rendered interface showcase. Play the attached videos below.
 
+https://github.com/user-attachments/assets/432eff3f-8d9f-41eb-86ec-de85d58250cc
 
-**Hardware demonstration:** recorded on the physical CYD prototype.
+https://github.com/user-attachments/assets/9c769ef0-3410-4cdf-9416-bb6f37415f1a
 
-Rendered interface walkthrough of v3.2: animated neural core, chat, Wi-Fi, keyboard and four selectable themes.
+https://github.com/user-attachments/assets/b8287e39-6627-479d-a974-a671647884e0
+
+[Hardware video file](hardwaredemo.mp4) · [Product video file](demo.mp4)
+
+## Themes
 
 | Theme | Appearance |
 | --- | --- |
