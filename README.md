@@ -14,6 +14,8 @@
 
 ## UI showcase
 
+**Hardware demonstration:** recorded on the physical CYD prototype; video upload pending.
+
 Rendered interface walkthrough of v3.2: animated neural core, chat, Wi-Fi, keyboard and four selectable themes.
 
 | Theme | Appearance |
@@ -93,9 +95,9 @@ nebula_github/
     demo.mp4             Interface showcase video
 ```
 
-## Development status
+## Hardware validation
 
-Experimental prototype. The firmware has not been verified by a full ESP32 compilation or physical-device test in the environment used to prepare this release. Display configuration, touch calibration, actual frame rate, memory consumption and the current TLS certificate chain require hardware validation. The neural animation indicates waiting, not actual model progress.
+**Physical ESP32 prototype demonstrated.** The author has recorded NEBULA AI running on an ESP32-2432S028 touchscreen, including on-device interaction and theme customization. This confirms operation of the demonstrated interface on physical hardware. Comprehensive performance, memory, networking and cross-revision testing remain outside the scope of this demonstration. The neural animation indicates waiting, not actual model progress.
 
 ## Author
 
