@@ -1,3 +1,17 @@
+
+
+https://github.com/user-attachments/assets/432eff3f-8d9f-41eb-86ec-de85d58250cc
+
+
+
+https://github.com/user-attachments/assets/9c769ef0-3410-4cdf-9416-bb6f37415f1a
+
+
+
+
+
+https://github.com/user-attachments/assets/b8287e39-6627-479d-a974-a671647884e0
+
 <div align="center">
 
 # NEBULA AI
