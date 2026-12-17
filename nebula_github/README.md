@@ -8,7 +8,13 @@
 
 ## Demo
 
-[**Watch the interface showcase (MP4)**](media/demo.mp4)
+| Video | Description |
+| --- | --- |
+| [▶ Hardware demo](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/hardwaredemo.mp4) | Physical ESP32-2432S028 prototype in operation |
+| [▶ Product showcase](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/demo.mp4) | v3.2 interface presentation |
+
+
+[**Watch the interface showcase (MP4)**](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/demo.mp4)
 
 A rendered UI walkthrough of NEBULA AI v3.2, featuring the animated neural core, chat, Wi-Fi, keyboard and all four themes.
 
@@ -67,6 +73,8 @@ flowchart LR
 
 ## Project layout
 
+The updated videos are in the repository root: [demo.mp4](../demo.mp4) and [hardwaredemo.mp4](../hardwaredemo.mp4).
+
 ```text
 NEBULA_AI_v3_2/
   NEBULA_AI_v3_2.ino   Arduino sketch entry
@@ -81,9 +89,9 @@ media/
   demo.mp4             Interface showcase video
 ```
 
-## Development status
+## Hardware validation
 
-Experimental prototype. The firmware has not been verified by a full ESP32 compilation or physical-device test in the environment used to prepare this release. Display configuration, touch calibration, actual frame rate, memory consumption and the current TLS certificate chain require hardware validation. The neural animation indicates waiting, not actual model progress.
+Physical ESP32 prototype demonstrated by the author. Comprehensive performance, memory, networking and cross-revision testing remain outside the scope of this demonstration. The neural animation indicates waiting, not actual model progress.
 
 ## Author
 
