@@ -6,15 +6,21 @@
 
 ![C++](https://img.shields.io/badge/C%2B%2B-Embedded-00599C) ![ESP32](https://img.shields.io/badge/Hardware-ESP32-E7352C) ![FreeRTOS](https://img.shields.io/badge/RTOS-FreeRTOS-2E8B57) ![Version](https://img.shields.io/badge/Version-3.2-8B5CF6)
 
-[![NEBULA AI interface showcase — click to watch](nebula_github/media/preview.jpg)](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/nebula_github/media/demo.mp4)
+[![NEBULA AI interface showcase — click to watch](nebula_github/media/preview.jpg)](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/demo.mp4)
 
-[**▶ Watch the UI showcase on GitHub**](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/nebula_github/media/demo.mp4) · [Firmware](nebula_github/NEBULA_AI_v3_2) · [Installation](#getting-started)
+[**▶ Watch the UI showcase on GitHub**](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/demo.mp4) · [**▶ Hardware demo**](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/hardwaredemo.mp4) · [Firmware](nebula_github/NEBULA_AI_v3_2) · [Installation](#getting-started)
 
 </div>
 
 ## UI showcase
 
-**Hardware demonstration:** recorded on the physical CYD prototype; video upload pending.
+| Video | Description |
+| --- | --- |
+| [▶ Hardware demo](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/hardwaredemo.mp4) | Physical ESP32-2432S028 prototype in operation |
+| [▶ Product showcase](https://github.com/funcaptchaenjoyer/NEBULA-AI/blob/main/demo.mp4) | v3.2 interface presentation |
+
+
+**Hardware demonstration:** recorded on the physical CYD prototype.
 
 Rendered interface walkthrough of v3.2: animated neural core, chat, Wi-Fi, keyboard and four selectable themes.
 
@@ -81,6 +87,8 @@ flowchart LR
 ## Project layout
 
 ```text
+demo.mp4              Updated product showcase
+hardwaredemo.mp4      Physical device demonstration
 nebula_github/
   NEBULA_AI_v3_2/
     NEBULA_AI_v3_2.ino   Arduino sketch entry
@@ -92,7 +100,7 @@ nebula_github/
     README.txt           Original installation notes
   media/
     preview.jpg          Interface showcase cover
-    demo.mp4             Interface showcase video
+    demo.mp4             Earlier interface showcase video
 ```
 
 ## Hardware validation
