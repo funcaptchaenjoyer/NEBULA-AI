@@ -4,7 +4,7 @@
 
 ![NEBULA AI interface preview](media/preview.jpg)
 
-![C++](https://img.shields.io/badge/C%2B%2B-embedded-00599C) ![ESP32](https://img.shields.io/badge/Hardware-ESP32-E7352C) ![FreeRTOS](https://img.shields.io/badge/RTOS-FreeRTOS-2E8B57) ![Version](https://img.shields.io/badge/Version-3.2-8B5CF6) ![Status](https://img.shields.io/badge/Status-experimental-orange)
+![C++](https://img.shields.io/badge/C%2B%2B-embedded-00599C) ![ESP32](https://img.shields.io/badge/Hardware-ESP32-E7352C) ![FreeRTOS](https://img.shields.io/badge/RTOS-FreeRTOS-2E8B57) ![Version](https://img.shields.io/badge/Version-3.2-8B5CF6) ![License](https://img.shields.io/badge/License-MIT-yellow.svg) ![Status](https://img.shields.io/badge/Status-experimental-orange)
 
 ## Demo
 
@@ -99,6 +99,8 @@ Physical ESP32 prototype demonstrated by the author. Comprehensive performance, 
 
 ## Author
 
-Mykola Shatokhin — embedded C++ project, with AI-assisted development and documentation.
+**Mykola Shatokhin** — creator and maintainer of NEBULA AI.
 
-The bundled font attribution is in `NEBULA_AI_v3_2/FONT_LICENSE.txt`. No general open-source license is assigned to the firmware in this package; the author can choose one before public release.
+## License
+
+The original project code is released under the [MIT License](../LICENSE). Third-party components retain their respective licenses. See [FONT_LICENSE.txt](NEBULA_AI_v3_2/FONT_LICENSE.txt) for bundled font attribution.
