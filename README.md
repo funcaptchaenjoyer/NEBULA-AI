@@ -37,6 +37,10 @@ https://github.com/user-attachments/assets/b8287e39-6627-479d-a974-a671647884e0
 
 NEBULA AI brings a conversational AI interface to a 320 × 240 resistive touchscreen using embedded C++, Arduino-ESP32 and Groq's OpenAI-compatible API. A FreeRTOS worker handles HTTPS requests separately from the display loop, allowing the neural-core waiting animation to continue while a response is pending.
 
+## AI model
+
+NEBULA AI uses **OpenAI GPT-OSS 20B** (`openai/gpt-oss-20b`) through the **Groq API**, with access via Groq's free tier subject to rate limits and availability. Inference runs in the cloud, not on the ESP32. A Groq API key and internet connection are required.
+
 ## Features
 
 - Animated neural core and touchscreen chat interface
@@ -102,7 +106,7 @@ nebula_github/
     README.txt           Original installation notes
   media/
     preview.jpg          Interface showcase cover
-    demo.mp4             Earlier interface showcase video
+
 ```
 
 ## Hardware validation
